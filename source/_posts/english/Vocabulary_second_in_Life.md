@@ -76,6 +76,21 @@ summary: English Words in Daily Life
 > possess  /pəˈzes/  v. <正式> 拥有，持有；具有（品质或能力）；（尤指邪恶的鬼魅或精灵）缠住，迷住；受（感情）支配，受（感情）影响；了解，懂得;
 > lies /laɪz/  v.（lie 的第三人称单数形式）躺卧或平放；位于，坐落；在于；说谎;  n. 谎言，谎话（lie 的复数）；
 
+* threat /θret/  n. 威胁，恐吓；构成威胁的人（或事物）；凶兆，征兆；（律）恐吓，威胁；
+* insult  /ɪnˈsʌlt; ˈɪnsʌlt/  v. 侮辱，冒犯；损害，危害；  n. 侮辱，冒犯；（医）（对组织、器官的）损伤；
+* settlement  /ˈset(ə)lmənt/  n.（解决争端的）协议，和解；定居点，聚居地 ；殖民，开拓； <法律>（关于钱财转让的）协议（书）；（欠款的）支付，偿付；定居行动；结算，清账；解决，处理；
+* humiliation /hjuːˌmɪliˈeɪʃn/  n. 耻辱，蒙羞；丢脸的事，尴尬的场合；
+* routine  /ruːˈtiːn/  n. 常规，惯例；生活乏味，无聊；（演出中的）一套动作，一系列笑话（等）；（为达到特定目的的）老一套，俗套；（计算机）例行程序； adj. 常规的，例行的；平常的，毫不特别的；平淡乏味的；
+> Threats, Insults, Settlements: How Jensen Huang Made Humiliation Routine  威胁、侮辱、和解：黄仁勋如何将羞辱变成一种常态
+
+* purchase  /ˈpɜːrtʃəs/  n. <正式>购买，采购；<正式>购买的东西；<法律>（非继承性的）财产置得；<正式>紧握，牢牢抓住；（移动重物的）滑轮（或类似装置）；  v. <正式> 购买，采购；
+> purchases  v.（贸易）购买；进货（purchase 的第三人称单数形式）； n. 所购物，获得物（purchase 的复数）；（商业、会计）购货，进货，采购；
+
+* shares /ʃer/  n.（金融）股份，股票；一份，份额（share 的复数形式）；  v. 分享，共享，共有；分担，分配（share 的第三人称单数形式）；
+> share  /ʃer/  v. 共享，合用；分享；分配；分担（责任），分摊（费用）；共同拥有（看法、特质或经历）；倾诉，吐露； n. 股份，股票；（共有财产的）部分所有权；责任，贡献；份额；（某物的）一个合理（或正常）的量；
+> Every child in America will receive two SpaceX shares, one from the company and one from me personally.
+
+
 * APEC:  Asia-Pacific Economic Cooperation 亚太经合组织
 > - 成立：1989 年 11 月，澳大利亚堪培拉
 > - 性质：亚太最高层级的经济合作论坛，不是条约型国际组织

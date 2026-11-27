@@ -42,3 +42,17 @@ summary: Common English Sentences, Common Expressions, Common Spoken Language
 
 * in deep shit  陷入麻烦：处于非常困难或麻烦的境地，通常是由于自己的错误或不幸的事件。
 > I'd have been in deep shit.
+
+* The mistake has been corrected 错误已经得到纠正
+> mistake  /mɪˈsteɪk/  n. 错误，过失；（用词或数字上的）错误，口误，笔误；（令人后悔的）错误；  v. 误解，误会；错误判断；把……误认为；
+
+* about 10 minutes remaining  还剩大约10分钟
+> remaining  /rɪˈmeɪnɪŋ/  adj. 剩下的，遗留的；尚未使用、解决的；尚未发生的；  v. 保持不变；遗留；尚待处理（remain 的现在分词）；
+> remain  /rɪˈmeɪn/   v. 逗留，留下；剩余，遗留；保持不变，一直是；仍需去做（或处理）；   n. 剩余（物），遗迹；遗体，残骸；
+
+* It is done. 完成了
+
+* look me up  寻找我，与我联系：邀请别人在某个地方或某个时间与自己见面。
+
+
+
