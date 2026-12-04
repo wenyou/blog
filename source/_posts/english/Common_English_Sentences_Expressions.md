@@ -54,5 +54,10 @@ summary: Common English Sentences, Common Expressions, Common Spoken Language
 
 * look me up  寻找我，与我联系：邀请别人在某个地方或某个时间与自己见面。
 
+* No way is impossible to courage.  勇者无惧。
+> courage  /ˈkɜːrɪdʒ/  n.勇气，胆量
+> impossible  /ɪmˈpɒsəbl; ɪmˈpɒsɪbəl/  /ɪmˈpɑːsəbl/  adj.不可能的，办不到的；（境况）极其艰难的；（人）难以对付的；  n.不可能的事（the impossible）；
 
 
+* rather not say  不愿透露 
+> rather  /ˈræðər/  adv.颇，相当；宁愿，最好（would rather）；而不是；更确切地说；（用以使表达的语气婉转）有几分，有点儿；恰恰相反，而是；

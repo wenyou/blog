@@ -90,6 +90,9 @@ summary: English Words in Daily Life
 > share  /ʃer/  v. 共享，合用；分享；分配；分担（责任），分摊（费用）；共同拥有（看法、特质或经历）；倾诉，吐露； n. 股份，股票；（共有财产的）部分所有权；责任，贡献；份额；（某物的）一个合理（或正常）的量；
 > Every child in America will receive two SpaceX shares, one from the company and one from me personally.
 
+* absenteeism  /ˌæbsənˈtiːɪzəm/  n. 旷工；旷课；有计划的怠工；经常无故缺席；
+
+
 
 * APEC:  Asia-Pacific Economic Cooperation 亚太经合组织
 > - 成立：1989 年 11 月，澳大利亚堪培拉

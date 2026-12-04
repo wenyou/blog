@@ -143,3 +143,17 @@ summary: Vocabulary in Computer Science
 
 * wipe /waɪp/  v.（用布、手等）擦干净，抹掉；擦掉（液体、污垢、印迹）；把（某物）擦干净；消除，抹去（计算机、磁带或录像机上的信息等）；擦干（洗过的碟子、杯子）；抹去（旧事）；彻底去除（或消灭）（某物）；涂抹（液体）；刷（卡）；  n.（湿）抹布，纸巾；擦，拭，擦净；划变；
 
+* itsy  adj.<非正式>极小的，微小的（常作 itsy-bitsy）
+> itsy-bitsy  /ˌɪtsi ˈbɪtsi/  adj.<非正式>极小的，非常小的，小巧玲珑的；亦作 itty-bitty
+> bitsy /ˈbɪtsɪ/  adj.极小的，微小的；东拼西凑的
+>> `.ipk`（Itsy Package）：嵌入式 Linux 软件包，源自 dpkg/deb 思路，OpenWrt、老 webOS、路由器、机顶盒常用，包管理器一般是 `opkg`（前身 ipkg）。
+>
+
+* valid interface combinations  有效的接口组合
+> combination  /ˌkɑːmbɪˈneɪʃn/  n. 结合体，联合体；结合，联合；（用于开锁的）数码组合；化合作用；两用（或多用的）物品；组合；
+
+* Coupon Code  n.优惠码（优惠券代码、折扣代码）
+> coupon  /ˈkuːpɑːn/  n.赠券，优惠券；（剪自报刊的）参赛表，订货单；（债券的）息票；（尤指战时食品、衣服或其他商品的）配给券，票证；（固定利息证券的）票面利率；
+
+* SoftAP = Software-enabled Access Point，软接入点（常叫软 AP）
+> 靠软件 / 驱动，让一块普通 Wi‑Fi 网卡变成无线热点，不需要专用硬件 AP 设备。
