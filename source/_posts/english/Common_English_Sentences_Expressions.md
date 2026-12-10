@@ -61,3 +61,35 @@ summary: Common English Sentences, Common Expressions, Common Spoken Language
 
 * rather not say  不愿透露 
 > rather  /ˈræðər/  adv.颇，相当；宁愿，最好（would rather）；而不是；更确切地说；（用以使表达的语气婉转）有几分，有点儿；恰恰相反，而是；
+
+* a lot of confidence 充满自信
+> confidence  /ˈkɑːnfɪdəns/  n. 自信，信心；信任，信赖；把握，肯定；保密，机密；秘密，知心话；
+
+* Tech icons and their real personalities.  科技偶像及其真实个性。
+> tech  /tek/  n. 技校，技术学院；技术（学），工艺（学），工业技术；技术员，技师；
+> icon  /ˈaɪkɒn/  /ˈaɪkɑːn/  n. 图标；偶像，代表；画像，雕像；圣像（如基督、圣母玛利亚等）；类象符号；
+> personality  /ˌpɜːrsəˈnæləti/  n. 个性，性格；魅力，品格（如活力、友好、幽默等）；（地方或事物的）特色；有突出个性的人；名人；
+
+* Good guy acting bad. 好人装坏人。
+* Bad guy acting good. 坏人装好人。
+> acting /ˈæktɪŋ/  adj. 代理的；表演的；  n. 表演，演技；  v.行动；举动，表现；假装（act 的现在分词形式）；
+* Selfless guy acting selfish.  无私的人表现得像自私。
+* Selfish guy acting selfless. 自私的人表现得像无私。
+> selfless  /ˈselfləs/  adj.无私的，忘我的
+> selfish /ˈselfɪʃ/  adj. 自私的，利己的
+* Wolf pretending to be a sheep. 狼假装成羊。
+> pretending  /prɪˈtendɪŋ/  v. 假装，伪装（pretend 的现在分词）；  n. 假装（给人虚假外表的行为）；  adj. 伪称的；乔饰的；
+> pretend /prɪˈtend/  v. 伪装，假装；（玩游戏时）假扮，装扮；自诩，自称（pretend to）；
+* Good guy surrounded by bad guys. 好人被坏人包围。
+> surround  /səˈraʊnd/  v. 围绕，环绕；（军队，警察等）包围；与……紧密相连（或相关）；喜欢结交（某类人），身边总有（某类东西）； n.（物品的）边，饰边；周围的事物，环境；
+* Unapologetic wolf. 无愧的狼
+> unapologetic /ˌʌnəˌpɑːləˈdʒetɪk/ adj. 不愿道歉的，不认错的，毫无悔意的
+> apologetic  /əˌpɑːləˈdʒetɪk/  adj. 道歉的，愧疚的；（为理论或宗教教义）辩护的，辩解的
+* Selfish guy.  自私的人。
+* Wolf turned into a sheep.  狼变成了羊。
+* Bad guy who doesn't pretend.  不伪装的坏人。
+* Wolf warning sheep about wolves. 狼向羊发出关于狼的警告。
+* All in one. 多合一； 全部合而为一；  一体化、多合一、全能一体
+> all-in-one machine 一体机
+> all-in-one package 一站式套餐
+

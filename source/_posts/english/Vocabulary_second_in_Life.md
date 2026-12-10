@@ -92,6 +92,45 @@ summary: English Words in Daily Life
 
 * absenteeism  /ˌæbsənˈtiːɪzəm/  n. 旷工；旷课；有计划的怠工；经常无故缺席；
 
+* blanket  /ˈblæŋkɪt; ˈblæŋkət/  n. 毯子，毛毯；厚层，覆盖层；气氛，氛围；障碍，障碍物； v. 覆盖，盖住，笼罩； adj. 总括的，全面的，通用的；
+> Winter snow blankets Beijing.
+
+* rebus  /ˈriːbəs/  n. 画谜，以图画、字母、数字等代表词语或音节的一种字谜；
+
+* decline /dɪˈklaɪn/  v. 下降，衰退；拒绝，谢绝；变格，词形变化； n. 减少，衰退；
+
+* prime  /praɪm/   adj. 主要的，首要的；优质的，第一流的；最可能的，最适合的；最理想的，最典型的；最初的，原始的；素（或质）数的（如2，3，5，7，11）；互为素或质数的； v. 事先指点，使（某人）做好准备；把（某事物）准备好，使备用；给（表面）涂上底色； n. 盛年，壮年时期；质数，素数；上标符号（'），（数字后）分钟（或英尺）符号；
+
+* anyway  /ˈeniweɪ/  adv. 不管怎样，无论如何；而且，加之；尽管，即使这样；对了，好吧（用于转换话题或回到前一个话题）；（用于表明某事不重要）反正；至少；总之；（表示有意结束谈话）那么；究竟，到底；噢，啊（用于结束谈话或离开）；
+
+* scum  /skʌm/  n. 浮渣，泡沫，浮垢；<非正式>人渣，败类，社会渣滓（集合名词）；<喻>糟粕； vi. 产生泡沫或浮渣；被浮渣覆盖，表面结垢； vt. 除去浮渣，清除浮垢；
+
+* apes /eɪps/  n. 猿，类人猿，猩猩（ape 的复数）；  v. 模仿，仿效（ape 的第三人称单数形式）；
+> ape  /eɪp/  n. 猿，类人猿；粗野的人，蠢人；  v. 模仿；
+
+* belong  /bɪˈlɒŋ/  /bɪˈlɔːŋ/  v. 应在……地方，应处于……状况；适应，合得来；归……所有；是……的成员，属于（某团体或组织）；居住；
+> belong 作动词，常译为“属于、归……所有”，也可以表示“适合待在某处或某个群体中，有归属感”。
+
+* violence /ˈvaɪələns/  n. 暴力，暴行；（言行的）狂暴，激烈，愤怒；巨大的破坏力；
+> do you have a comment on the violence that led to this death? 你对导致他死亡的暴力事件有什么评论吗？
+> I think it's really terrible. 我觉得太可怕了
+> terrible  /ˈterəb(ə)l/  adj. 糟糕的，令人极为不快的；极度的，极其严重的；劣质的，很差劲的；可怕的，骇人的；生病的，不高兴的；危害极大的，造成极大伤害的；
+
+* vicious  /ˈvɪʃəs/  adj. 凶险的，会造成伤害的；严厉的，恶毒的，恶意的；剧烈的，恶劣的；<文>不道德的，罪恶的；
+> he was violent and vicious. 他既暴力又恶毒。
+> violent  /ˈvaɪələnt/  adj. 暴力的；（人）有暴力倾向的；含暴力行为的；剧烈的；（风、暴风雨或爆炸）强烈的，猛烈的；带有强烈愤怒情绪的，激烈的；（颜色的）鲜艳的；
+> this kid is an animal. 这孩子是个禽兽。 I don't care if he's twelve years old or if he's a hundred years old, he's an animal what he did, and he should pay a much bigger price 我不管他是不是十二岁或者他已经一百岁了，他做的事是个禽兽, 他应该付出更大的代价。
+
+* jail /dʒeɪl/  n. 监狱；监禁； v. 监禁；
+
+* ridiculous  /rɪˈdɪkjələs/ adj.可笑的，荒谬的
+> it's ridiculous. 太荒唐了
+
+* reunion  /ˌriːˈjuːniən; riːˈjuːnjən/   n.（有组织的）聚会，团聚；重逢，团圆；再联合，重新统一；
+
+* overhear  /ˌəʊvəˈhɪə(r)/  /ˌoʊvərˈhɪr/   v.无意中听到，偷听到；
+
+* matter  /ˈmætər/  n.事情，问题；事态，情况；困境，麻烦（the matter）；物质；材料，物品，东西；书面材料，印刷品；（身体感染部位排出的）脓，黄水；命题内容；（表示数量或时间之少）大约，左右；（法庭审问或证明的）事项，案件；  v. 要紧，有关系；（伤口）化脓，流脓；
 
 
 * APEC:  Asia-Pacific Economic Cooperation 亚太经合组织
