@@ -244,7 +244,7 @@ summary: Vocabulary in Computer Science
 
 * abandon  /əˈbændən/  v. 抛弃，遗弃；（因危险）离开，舍弃；中止，不再有；放弃（信念、信仰或看法）；陷入，沉湎于（某种情感）；  n. 放任，放纵
 * awesome  /ˈɔːsəm/  adj. 让人惊叹的，令人敬畏的；非常棒的，极佳的；
-
+preset
 * subnetting  v.子网划分（subnet 的现在分词）
 
 * raw  /rɔː/  adj.生的，未煮过的；天然的，未经加工的；（信息）未经处理的，原始的；（感情，品质）强烈的，不掩饰的；（皮肤）刺痛的；（人）生疏无知的，未经训练的；（音乐、艺术、语言等）质朴的，未经琢磨的；（文字）不加掩饰的，如实坦陈的；  n.擦伤处； 
@@ -252,4 +252,21 @@ summary: Vocabulary in Computer Science
 * SelfContained 自包含
 > **自包含、独立完备（技术最常用）** : 自带全部依赖，不用外部组件就能运行。
 > **self-contained** /ˌself kənˈteɪnd/（形容词，常连写 self-contained）
+
+* Regional presets setting  区域预设设置
+> regional  /ˈriːdʒənl/  adj. 地区的，区域的；（与）首都以外各地（有关）的；  n. （邮票、报纸等）地方版；
+> preset    /ˌpriːˈset/  v. 预调，预置； 预先决定，事先安排；预先设置，预调（设备）； n. 预调装置；  adj. 预先装置的，预先调整的；
+
+* promotion  /prəˈmoʊʃ(ə)n/  n. 提拔，晋升；促销，推销； 促进，提倡；（体育运动队的）晋级，升级；（为获利而举办的）体育赛事（尤指系列拳击赛）；（化学）助催化；
+
+
+* zh-Hant 繁体汉语  Traditional Chinese
+* zh-Hans 简体汉语  Simplified Chinese 
+> 这是 BCP 47 语言标签标准，多用于网站、i18n 国际化、字幕、App 多语言配置。
+>> - `zh` 是中文总码；
+>> - `-Hans` / `-Hant` 指明书写体系，不是方言；
+>> - 还有细分如 `zh-CN`（大陆简体）、`zh-TW`（台湾繁体）、`zh-HK`（香港繁体）。
+> traditional  /trəˈdɪʃənl/  adj. 传统的；根据传统而制造（或使用）的；因袭的，守旧的；（活动）惯例的，经常从事的；典型的；
+> simplified /ˈsɪmplɪfaɪd/  adj. 简化了的，简化的；  v. 简化，精简（simplify 的过去式和过去分词）；
+> simplify  /ˈsɪmplɪfaɪ/  v. 使简易，简化
 

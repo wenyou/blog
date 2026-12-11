@@ -132,6 +132,21 @@ summary: English Words in Daily Life
 
 * matter  /ˈmætər/  n.事情，问题；事态，情况；困境，麻烦（the matter）；物质；材料，物品，东西；书面材料，印刷品；（身体感染部位排出的）脓，黄水；命题内容；（表示数量或时间之少）大约，左右；（法庭审问或证明的）事项，案件；  v. 要紧，有关系；（伤口）化脓，流脓；
 
+* **colors**
+> teal /tiːl/  n. 短颈野鸭，水鸭；蓝绿色，水鸭色；  adj. 蓝绿色的，青绿色的；
+> amber  /ˈæmbər/  n. 琥珀色，黄褐色；琥珀；  adj. 琥珀色的，黄褐色的；琥珀制的；
+> lime  /laɪm/  n.酸橙（树）；酸橙饮料；酸橙绿色，淡黄绿色；石灰，生石灰；欧椴树，菩提树；  v. 撒石灰于；坐着（或站着）闲聊；粉刷，用石灰涂白；
+> lightblue  浅蓝色
+> cyan  /ˈsaɪæn; ˈsaɪən/  n. 蓝绿色，青色（用于印刷）；  adj.青色的；
+> indigo  /ˈɪndɪɡoʊ/  n. 靛蓝色；木蓝属植物；靛蓝染料；  adj.（介于深蓝色和紫色之间）靛蓝色的；
+> deeporange  深橙色
+> deeppurple 深紫
+> lightgreen 浅绿色
+> pink  /pɪŋk/  adj. 粉红色的；（因窘迫、愤怒或剧烈活动而）脸色发红的；同性恋的；兴奋的（tickled pink）  n. 粉红色；粉红色衣服或衣料；满面红光，容光焕发（in the pink (of)）；粉红色桌球；  v. 变成粉红色；
+> bluegrey  蓝灰色
+> brown  /braʊn/  adj. 褐色的，棕色的；肤色深的，晒黑的；  n.褐色，棕色；褐色的东西； v. （使）变成棕色，成褐色；
+
+
 
 * APEC:  Asia-Pacific Economic Cooperation 亚太经合组织
 > - 成立：1989 年 11 月，澳大利亚堪培拉
